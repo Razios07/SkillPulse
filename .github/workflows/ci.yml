@@ -4,12 +4,12 @@ on:
   push :
 
 jobs : 
-  build :  #Job name  
-    runs-on : ubuntu-latest
+  build:  #Job name  
+    runs-on: ubuntu-latest
 
-    steps :
-      -name : Checkout code 
-      -uses : actions/checkout@v4
+    steps:
+      -name: Checkout code 
+      -uses: actions/checkout@v4
 
-      -name : Set up Docker Buildx
-      -uses : actions/docker/setup-buildx@v
+      -name: Set up Docker Buildx
+      -uses: actions/docker/setup-buildx@v
